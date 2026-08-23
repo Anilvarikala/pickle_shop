@@ -11,6 +11,7 @@ import Register from './pages/Register';
 import Checkout from './pages/Checkout';
 import AdminDashboard from './pages/AdminDashboard';
 import ProductsPage from './pages/ProductsPage';
+import Orders from './pages/Orders';
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
             <Route path="/login" element={<Login />} />
             <Route path="/register" element={<Register />} />
             <Route path="/checkout" element={<Checkout />} />
+            <Route path="/my-orders" element={<Orders />} />
             <Route path="/products" element={<ProductsPage />} />
             <Route path="/admin" element={<AdminDashboard />} />
           </Routes>

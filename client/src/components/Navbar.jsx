@@ -31,7 +31,7 @@ const Navbar = () => {
 
                     {user ? (
                         <div className="user-menu">
-                            <span className="user-name">Hi, {user.name.split(' ')[0]}</span>
+                            <Link to="/my-orders" className="user-name">Hi, {user.name.split(' ')[0]}</Link>
                             <button onClick={logout} className="action-icon btn-icon">
                                 <FaSignOutAlt />
                             </button>
